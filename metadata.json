@@ -1,0 +1,6 @@
+{
+  "name": "PulseWave",
+  "description": "A modern dark-mode Android music player with playlist management, real audio streaming, offline downloads, and customizable animated themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
